@@ -74,6 +74,7 @@ jobs:
         with:
           name: ${{ matrix.systeme }}
           path: sortie/*
+          retention-days: 1
 
   publier:
     needs: construire
